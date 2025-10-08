@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!-- 
+      =========================================================
+      Project: OpenMint — Decentralized NFT Marketplace
+      Description:
+        Entry point for the OpenMint web client.
+        Responsible for initializing the root of the React-based
+        decentralized NFT marketplace application.
+      =========================================================
+    -->
+
+    <!-- Define character encoding for consistent text rendering -->
+    <meta charset="UTF-8" />
+
+    <!-- 
+      Enables responsive scaling across devices.
+      The "width=device-width" ensures the viewport matches
+      the physical screen size of the device.
+    -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- 
+      Title: Appears on browser tabs and search results.
+      Keeping it concise yet descriptive improves discoverability.
+    -->
+    <title>OpenMint | Next-Gen NFT Marketplace</title>
+
+    <!-- 
+      Base path for all relative URLs.
+      Important for routing consistency when deployed on decentralized
+      networks like IPFS or Internet Computer canisters.
+    -->
+    <base href="/" />
+
+    <!-- 
+      External stylesheet linking.
+      CSS handles layout, typography, and responsive behavior.
+      Keeping styling external supports browser caching and cleaner separation of concerns.
+    -->
+    <link rel="stylesheet" href="main.css" type="text/css" />
+
+    <!-- 
+      Potential Enhancement:
+      <link rel="icon" href="favicon.ico" type="image/x-icon" />
+      Adds a recognizable brand icon to browser tabs.
+    -->
+  </head>
+
+  <body>
+    <!-- 
+      The root div acts as the mounting point for the React virtual DOM.
+      During runtime, the React renderer (from index.js or main.jsx)
+      injects and controls the entire application UI here.
+    -->
+    <div id="root"></div>
+
+    <!-- 
+      Optional:
+      JavaScript entry point — typically bundled by Webpack/Vite/DFX.
+      <script src="main.js" type="module"></script>
+      Keeping it commented maintains structure without version changes.
+    -->
+  </body>
+</html>
